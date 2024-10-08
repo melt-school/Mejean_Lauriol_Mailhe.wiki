@@ -12,7 +12,7 @@ Les Piliers de la Création sont un site crucial pour l'étude de la formation d
 
 == Galerie d'Images ==
 
-[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg|Les Piliers de la Création vus par le télescope Hubble]]
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg|frame|Les Piliers de la Création vus par le télescope Hubble]]
 
 == Liens Externes ==
 
