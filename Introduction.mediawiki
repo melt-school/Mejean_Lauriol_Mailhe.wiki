@@ -1,1 +1,34 @@
-Les '''''Piliers de la création''''' sont une image capturée pour la première fois par jeff Hester et Paul Scowen le 1er avril 1995 grâce au télescope spatial [https://en.wikipedia.org/wiki/Hubble_Space_Telescope ''Hubble''].
+== Piliers de la Création ==
+
+Les '''Piliers de la Création''' sont une formation célèbre située dans la nébuleuse de l'Aigle, à environ 7 000 années-lumière de la Terre. Cette structure spectaculaire est composée de colonnes de gaz et de poussière qui s'étendent sur plusieurs années-lumière. Les Piliers de la Création sont l'un des sites les plus emblématiques et les plus photographiés de l'univers, grâce à leur apparence dramatique et à leur importance scientifique.
+
+== Contexte Historique ==
+
+Les Piliers de la Création ont été découverts et photographiés pour la première fois en détail par le télescope spatial Hubble en 1995. Les images prises par Hubble ont révélé des détails sans précédent de cette région de formation d'étoiles, montrant des structures complexes de gaz et de poussière. Ces images ont captivé l'imagination du public et des scientifiques, devenant l'une des images les plus célèbres de l'astronomie moderne.
+
+== Importance Scientifique ==
+
+Les Piliers de la Création sont un site crucial pour l'étude de la formation des étoiles. Les colonnes de gaz et de poussière sont des berceaux où de nouvelles étoiles se forment à partir de la matière interstellaire. Les observations de cette région ont permis aux astronomes de mieux comprendre les processus qui conduisent à la naissance des étoiles et des systèmes planétaires.
+
+== Galerie d'Images ==
+
+<gallery mode="packed">
+Image:Piliers_de_la_Création_Hubble.jpg|Les Piliers de la Création vus par le télescope Hubble
+Image:Piliers_de_la_Création_Spitzer.jpg|Les Piliers de la Création vus par le télescope Spitzer
+</gallery>
+
+== Liens Externes ==
+
+* [http://hubblesite.org/newscenter/archive/releases/1995/44/ HubbleSite - Les Piliers de la Création]
+* [http://www.nasa.gov/mission_pages/spitzer/multimedia/20070110.html NASA - Les Piliers de la Création vus par Spitzer]
+
+== Références ==
+
+<references/>
+
+== Sources ==
+
+* [http://hubblesite.org/newscenter/archive/releases/1995/44/ HubbleSite - Les Piliers de la Création]
+* [http://www.nasa.gov/mission_pages/spitzer/multimedia/20070110.html NASA - Les Piliers de la Création vus par Spitzer]
+* [https://www.nasa.gov/feature/goddard/2017/hubble-revisits-iconic-pillars-of-creation-20-years-later NASA - Hubble revisite les Piliers de la Création 20 ans plus tard]
+* [https://en.wikipedia.org/wiki/Pillars_of_Creation Wikipedia - Pillars of Creation]
