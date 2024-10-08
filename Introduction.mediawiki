@@ -1,5 +1,8 @@
 == Piliers de la Création ==
 
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg]]
+
+
 Les '''Piliers de la Création''' sont une formation célèbre située dans la nébuleuse de l'Aigle, à environ 7 000 années-lumière de la Terre. Cette structure spectaculaire est composée de colonnes de gaz et de poussière qui s'étendent sur plusieurs années-lumière. Les Piliers de la Création sont l'un des sites les plus emblématiques et les plus photographiés de l'univers, grâce à leur apparence dramatique et à leur importance scientifique.
 
 == Contexte Historique ==
@@ -10,14 +13,8 @@ Les Piliers de la Création ont été découverts et photographiés pour la prem
 
 Les Piliers de la Création sont un site crucial pour l'étude de la formation des étoiles. Les colonnes de gaz et de poussière sont des berceaux où de nouvelles étoiles se forment à partir de la matière interstellaire. Les observations de cette région ont permis aux astronomes de mieux comprendre les processus qui conduisent à la naissance des étoiles et des systèmes planétaires.
 
-== Galerie d'Images ==
-
-[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg|frame|Les Piliers de la Création vus par le télescope Hubble]]
-
-
 == Sources ==
 
 * [https://hubblesite.org/contents/media/images/3862-Image?keyword=eagle HubbleSite - Les Piliers de la Création]
-* [http://www.nasa.gov/mission_pages/spitzer/multimedia/20070110.html NASA - Les Piliers de la Création vus par Spitzer]
-* [https://www.nasa.gov/feature/goddard/2017/hubble-revisits-iconic-pillars-of-creation-20-years-later NASA - Hubble revisite les Piliers de la Création 20 ans plus tard]
-* [https://en.wikipedia.org/wiki/Pillars_of_Creation Wikipedia - Pillars of Creation]
+* [https://www.nasa.gov/universe/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/]
+* [https://en.wikipedia.org/wiki/Pillars_of_Creation]
