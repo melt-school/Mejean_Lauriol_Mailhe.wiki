@@ -3,6 +3,6 @@
 #[[Qu'est‐ce que les Piliers de la création ?]]
 #Ce que nous apprend la NASA 
 #Les observations réalisées sur les Piliers de la Création
-##Le pilier droit
-##Le pilier gauche
-##Le pilier central
+#*Le pilier droit
+#*Le pilier gauche
+#*Le pilier central
