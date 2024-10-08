@@ -1,8 +1,4 @@
-==Bienvenue sur le wiki des Piliers de la création.==
-
-
-
-==='''Sommaire'''===
+=='''Sommaire'''==
 #[[Introduction]]
 #[[Qu'est‐ce que les Piliers de la création ?]]
 #Ce que nous apprend la NASA 
