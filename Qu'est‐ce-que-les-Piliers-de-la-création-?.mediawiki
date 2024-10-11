@@ -2,6 +2,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Les Piliers de la Creation sont ce qu’on appelle des poussières interstellaires. En astronomie, une poussière interstellaire est une agglomération d’atomes, leur nombre varie de quelques dizaines à quelques milliards. Ensemble, leur taille varie de quelques nanomètres à environ une centaine. Les poussières interstellaires représentent ~1 % de la masse du milieu interstellaire.  
 
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg]]
+
 &nbsp;&nbsp;&nbsp;&nbsp;Elles ont pour effet d’atténuer la lumière des étoile environnantes. Tous les 1 000 al, elles la diminuent presque de moitié. Néanmoins, seul le spectre de la lumière visible est affecté, les infra-rouges et les ultra-violet ne sont pas diminué par les poussières interstellaires. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Elle se trouve à ~7 000 al de notre système solaire, en plein cœur de la nébuleuse de l’Aigle. Ses piliers forment son “talon”. 
