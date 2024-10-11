@@ -12,7 +12,7 @@ Plusieurs observations ont été réalisées par la NASA, offrant un aperçu des
 &rarr; Le pilier central possède une protoétoile brillante en rouge vif. Une protoétoile est une matière interstellaire primordiale à la naissance d'une étoile. Cette matière interstellaire participe à une phase de condensation qui prélude la naissance d'une étoile. Cette tache rouge correspond donc a une étoile naissance. 
 
 <div style="text-align: center;">
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/726732_poster_middle2.png]] &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/zoom2-6350.png]]
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/726732_poster_middle2.png]] &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/zoom2-6350.png]]
 </div>
 
 == Le pilier de gauche ==
