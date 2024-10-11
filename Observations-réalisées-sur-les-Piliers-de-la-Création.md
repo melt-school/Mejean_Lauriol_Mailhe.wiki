@@ -1,4 +1,4 @@
-[[https://github.com/HorreurGame/test/blob/main/imagehhedfrertr.png]]
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/imagehhedfrertr.png]]
 
 = Observations réalisées sur les Piliers de la Création =
 
@@ -11,7 +11,7 @@ Plusieurs observations ont été réalisées par la NASA, offrant un aperçu des
 
 == Le pilier de gauche ==
 
-[[https://github.com/HorreurGame/test/blob/main/Eagle_nebula_pillars_left.jpg|thumb|right|Texte alternatif]]
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars_left.jpg|thumb|right|Texte alternatif]]
 Le pilier de gauche est différent des deux autres. En effet, il possède une sorte de crevasse sur le côté droit du pilier, que les observateurs ont appelée « ''arc diagonal'' ». 
 ==== Mais d'où vient cet arc diagonal ? ====
 Selon les recherches effectuées, cet arc a été causé par un jet de matière. Ce jet de matière a lui-même été causé par une étoile naissante, ce qui signifie qu'une étoile est née malgré le fait qu'elle soit cachée à nos yeux.
@@ -24,7 +24,7 @@ Ces structures se développent sur 4 à 5 années-lumière. La nébuleuse de l'A
 
 ====  ====
 
-__*[[https://github.com/HorreurGame/test/blob/main/nebule2.png]]__*__[[https://github.com/HorreurGame/test/blob/main/serpant%205.png]]*__
+__*[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/nebule2.png]]__*__[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/serpant%205.png]]*__
 
 == Le(s) Source(s) ==
 * [https://www.lebigdata.fr/un-trip-sous-lsd-la-nasa-vous-emmene-aux-piliers-de-la-creation]
