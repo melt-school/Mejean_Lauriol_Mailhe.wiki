@@ -1,8 +1,6 @@
-== Où se trouve-elle ? ==
+== Où se trouve-ils ? ==
 
 &nbsp;&nbsp;&nbsp;&nbsp;Les Piliers de la Creation sont ce qu’on appelle des poussières interstellaires. En astronomie, une poussière interstellaire est une agglomération d’atomes, leur nombre varie de quelques dizaines à quelques milliards. Ensemble, leur taille varie de quelques nanomètres à environ une centaine. Les poussières interstellaires représentent ~1 % de la masse du milieu interstellaire.  
-
-[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg]]
 
 &nbsp;&nbsp;&nbsp;&nbsp;Elles ont pour effet d’atténuer la lumière des étoile environnantes. Tous les 1 000 al, elles la diminuent presque de moitié. Néanmoins, seul le spectre de la lumière visible est affecté, les infra-rouges et les ultra-violet ne sont pas diminué par les poussières interstellaires. 
 
@@ -14,5 +12,11 @@
 
 == Sa découverte ==
 
-&nbsp;&nbsp;&nbsp;&nbsp; Ici se trouve les détails de sa découverte
+&nbsp;&nbsp;&nbsp;&nbsp; Grace à sa caméra Wide Field and Planetary Camera 2 (WFPC2 pour les intimes), le téléscope spatial Hubble (metre le lien) est le premiers à capturer une image des Piliers de la Création. Cette caméra est composé de 4 objectifs indépendants et de champs différents, ce cette différence qui donne l'éscalier en haut à droit observable sur la photo.
+
+[[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg]]
+
+L'image final est composé de 32 images, c'est le logiciel photo qui permet à l'image final d'ếtre si précis malgrès la résolution des apareils photo qui sont de 2,5 megapixel, en comparaison, les caméras de l'IPhone 15 ont une résolution de 48 mégapixel.
+
+En 2015, de nouvelles images capturé par le telescope spatial James Webb nous montrent que l'un des piliers s'est élargi d'environ 0,01 al et qu'un nouveau piliers de la même taille est apparu.
 
