@@ -12,11 +12,14 @@
 
 == Sa découverte ==
 
-&nbsp;&nbsp;&nbsp;&nbsp; Grace à sa caméra Wide Field and Planetary Camera 2 (WFPC2 pour les intimes), le téléscope spatial Hubble (metre le lien) est le premiers à capturer une image des Piliers de la Création. Cette caméra est composé de 4 objectifs indépendants et de champs différents, ce cette différence qui donne l'éscalier en haut à droit observable sur la photo.
+&nbsp;&nbsp;&nbsp;&nbsp; Grace à sa caméra Wide Field and Planetary Camera 2 (WFPC2 pour les intimes), le télescope spatial [https://fr.wikipedia.org/wiki/Hubble_(télescope_spatial) Hubble] est le premiers à capturer une image des Piliers de la Création. Cette caméra est composé de 4 objectifs indépendants et de champs différents, ce cette différence qui donne l'escalier en haut à droit observable sur la photo.
 
 [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/Eagle_nebula_pillars.jpg]]
 
-L'image final est composé de 32 images, c'est le logiciel photo qui permet à l'image final d'ếtre si précis malgrès la résolution des apareils photo qui sont de 2,5 megapixel, en comparaison, les caméras de l'IPhone 15 ont une résolution de 48 mégapixel.
+L'image final est composé de 32 images, c'est le logiciel photo qui permet à l'image final d'ếtre si précis malgrès la résolution des apareils photo qui sont de 2,5 mégapixel, en comparaison, les caméras de l'IPhone 15 ont une résolution de 48 mégapixel.
 
-En 2015, de nouvelles images capturé par le telescope spatial James Webb nous montrent que l'un des piliers s'est élargi d'environ 0,01 al et qu'un nouveau piliers de la même taille est apparu. Ses dernières photos ont été capturé dans "l'infrarouge proche", cette nouvelle technologie permet d'afficher de nombreuses jeunes étoiles.
+En 2015, de nouvelles images capturé par le télescope spatial James Webb nous montrent que l'un des piliers s'est élargi d'environ 0,01 al et qu'un nouveau piliers de la même taille est apparu. Ses dernières photos ont été capturé dans "l'infrarouge proche", cette nouvelle technologie permet d'afficher de nombreuses jeunes étoiles.
 
+== Les Sources ==
+
+[[https://fr.wikipedia.org/wiki/Piliers_de_la_création_(astronomie)]]
