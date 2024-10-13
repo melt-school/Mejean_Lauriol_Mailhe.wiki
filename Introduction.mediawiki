@@ -7,7 +7,7 @@ Les '''Piliers de la Création''' sont une formation célèbre située dans la n
 Les Piliers de la Création ont été découverts et photographiés pour la première fois en détail par le télescope spatial Hubble en 1995. Les images prises par Hubble ont révélé des détails de cette région de formation d'étoiles, montrant des structures complexes de gaz et de poussière. Ces images ont fortement intéressé l'imagination du public et des scientifiques, ce qui l'a rendu célèbre dans le monde entier.
 
 [[https://github.com/melt-school/Mejean_Lauriol_Mailhe/blob/main/images_wiki/opo0524a.jpg]]
-(Image du télescope Hubble, Crédit : STScI et [[Qu'est-ce que la NASA ? | NASA]])
+(Image du télescope Hubble, Crédit : STScI et [https://github.com/melt-school/Mejean_Lauriol_Mailhe/wiki/Qu'est%E2%80%90ce-que-la-NASA-%3F NASA])
 
 == Importance Scientifique ==
 
